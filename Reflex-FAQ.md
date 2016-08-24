@@ -18,5 +18,6 @@ https://github.com/tolysz/reflex-todomvc/
 https://github.com/yamafaktory/reflex-starter
 
 However, there might be issues preventing build from succeeding, in this case it's worth investigating the node version installed:
+
 https://github.com/commercialhaskell/stack/issues/2495
 https://github.com/commercialhaskell/stack/issues/1632
