@@ -37,7 +37,7 @@ The three main types to understand in Reflex are Behavior, Event, and Dynamic.
 
 #### Dynamic
 
-`Dynamic t a` is an abstraction that has a value at all points in time AND can notify you when its value is updated.  They can be viewed as a step function over time, with the value changing at every occurrence.
+`Dynamic t a` is an abstraction that has a value at all points in time AND can notify you when its value is updated.  They are essentially a tuple of an Event and a Behavior boxed up in a way that keeps everything consistent.  They can be viewed as a step function over time, with the value changing at every occurrence.
 
 ### What is the type variable `t`?
 
