@@ -42,3 +42,7 @@ The three main types to understand in Reflex are Behavior, Event, and Dynamic.
 ### What is the type variable `t`?
 
 The `t` in many of the type signatures represents which Reflex timeline is in use.  In the vast majority of use cases you will never need to care about `t`.  Just use it where required and don't worry about needing to understand it.
+
+### Does reflex-dom support virtual-dom?
+
+Reflex-dom doesn't need virtual-dom because it inherently keeps track of just what changed and only updates those things.
