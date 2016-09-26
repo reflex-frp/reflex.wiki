@@ -46,3 +46,7 @@ The `t` in many of the type signatures represents which Reflex timeline is in us
 ### Does reflex-dom support virtual-dom?
 
 Reflex-dom doesn't need virtual-dom because it inherently keeps track of just what changed and only updates those things.
+
+### How can I associate some information when performing an XHR request and use it when processing a response event?
+
+Use `performRequestsAsync`. This expects an event holding a `Traversable` of `XhrRequest`s so using pair to attach additional data does the trick (as `((,) a)` has Traversable instance).
